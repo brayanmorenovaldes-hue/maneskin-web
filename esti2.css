@@ -1,0 +1,43 @@
+body {
+
+background-image: url(imagenes/imagen4.avif);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+div h2{
+    font-size:xx-large;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(3 ,1fr);
+    gap: 30px;
+    text-align: center;
+}
+.cancion img {
+    width: 200%;
+    max-width: 400px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cancion img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+.cancion h2{
+    margin-bottom: auto;
+    font-size: 50px;
+}

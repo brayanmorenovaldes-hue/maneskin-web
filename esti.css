@@ -1,0 +1,37 @@
+body {
+
+background-image: url(imagenes/imagen3.webp);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+
+}
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: rgb(132, 43, 43);
+    
+}
+ 
+img {
+    text-align: center;
+    margin: 300;
+    margin-top: 50px;
+  width: 700px; height: 500px;
+  box-shadow: 0 4px 20px rgb(255, 255, 255);
+  animation: latido 2s infinite; 
+}
+
+@keyframes latido {
+  75% { transform: scale(1.1); }
+  
+}
+h2 {
+    font-size: 50px;
+    text-align: center;
+    color: rgb(217, 128, 128);
+}
+h6 {
+    color: aliceblue;
+}
